@@ -1,0 +1,17 @@
+STUDENT MANAGEMENT SYSTEM
+
+Add Student
+Search Student
+Display Students
+Delete Student
+Exit
+
+Enter your choice: 2
+
+Enter Roll Number: 102
+
+Student Found!
+
+Roll Number: 102 Name: Suresh Department: ECE
+
+Student Search Completed Successfully!
