@@ -1,0 +1,16 @@
+STUDENT MANAGEMENT SYSTEM - FEATURES
+
+Add Student
+Search Student by Roll Number
+Display All Students
+Delete Student
+View Student Details
+
+PROJECT BENEFITS:
+
+Easy student record management.
+Fast searching using roll numbers.
+Simple Java programming concepts.
+Easy to understand and maintain.
+
+PROGRAMMING LANGUAGE: JAVA
